@@ -5,30 +5,34 @@ import type { Product } from "@type/product.type"
 
 const BodySeven = () => {
   const addItem = useCartStore((state) => state.addItem)
-  const product: Product[] = [
+  
+  const products: Product[] = [
      {
+       id: "1", 
        title: "Amet Commodo Nulla Facilisi Vehicula Ipsum",
        category: "USEFUL",
        description: "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do…",
        image: "src/app/images/article-image-5-500x415.webp",
        productLink: "/",
-      categoryLink: "/category/gadgets"
+       categoryLink: "/category/gadgets"
      },
      {
-       title:"Urnaneque Viverra Justo Ultrices Sapieneget",
+       id: "2", 
+       title: "Urnaneque Viverra Justo Ultrices Sapieneget",
        category: "GADGETS",
        description: "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do…",
        image: "src/app/images/article-image-4-500x415.webp",
        productLink: "/",
-      categoryLink: "/category/gadgets"
+       categoryLink: "/category/gadgets"
      },
      {
+       id: "3", 
        title: "Tristique Magna Amet Purus Gravida Quisblandit",
        category: "EXPIRIENCE",
        description: "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do…",
        image: "src/app/images/article-image-6-500x415.webp",
        productLink: "/",
-      categoryLink: "/category/gadgets"
+       categoryLink: "/category/gadgets"
      }
    ]
  
@@ -64,9 +68,9 @@ const BodySeven = () => {
         </Flex>
 
         <SimpleGrid columns={{ base: 1, md: 2, lg: 3 }} gap={6}>
-          {product.map((product, index) => (
+          {products.map((product) => (
             <Box 
-              key={index}
+              key={product.id} 
               bg="white" 
               borderRadius="2xl" 
               overflow="hidden"
@@ -112,8 +116,8 @@ const BodySeven = () => {
             
                 <RouterLink to={product.productLink} style={{ textDecoration: "none" }}>
                   <Text fontSize="xs" fontWeight="md" color="blackAlpha.700" pb="6" _hover={{ color: "blue"}}>
-                  {product.category}
-                </Text> 
+                    {product.category}
+                  </Text> 
                   
                   <Heading 
                     fontSize="xl" 
@@ -128,14 +132,14 @@ const BodySeven = () => {
                 </RouterLink>
                 
                 
-                  <Text 
-                    color="blackAlpha.600" 
-                    fontSize="md"
-                    fontWeight="light"
-                    cursor="pointer"
-                  >
-                    {product.description}
-                  </Text>
+                <Text 
+                  color="blackAlpha.600" 
+                  fontSize="md"
+                  fontWeight="light"
+                  cursor="pointer"
+                >
+                  {product.description}
+                </Text>
 
     
                 <Button 
@@ -152,6 +156,7 @@ const BodySeven = () => {
                   }}
                   transition="all 0.2s"
                   onClick={() => addItem({
+                      id: product.id, 
                       name: product.title,
                       image: product.image,
                       productLink: product.productLink,

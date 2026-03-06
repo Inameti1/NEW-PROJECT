@@ -1,10 +1,9 @@
-import { Avatar, Box, Breadcrumb, Button, Circle, CloseButton, Container, Dialog, Flex, Heading, HStack, Icon, IconButton, Image, Portal, SimpleGrid, Stack, Text, VStack } from "@chakra-ui/react";
+import { Avatar, Box, Breadcrumb, Button, Circle, CloseButton, Container, Dialog, Flex, Heading, HStack, Icon, Image, Portal, SimpleGrid, Stack, Text, VStack } from "@chakra-ui/react";
 import NavBar from "./Nav";
 import { Link } from "react-router";
 import { LiaSlashSolid } from "react-icons/lia";
 import CountUp from "react-countup";
 import { FaPlay } from "react-icons/fa";
-import { LuArrowRightFromLine } from "react-icons/lu";
 import Subscribe from "./Subscribe";
 import Footer from "./Footer";
 

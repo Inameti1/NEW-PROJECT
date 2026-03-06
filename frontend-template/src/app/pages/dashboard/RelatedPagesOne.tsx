@@ -7,6 +7,7 @@ const RelatedProductsOne = () => {
   const addItem = useCartStore((state) => state.addItem)
   const products: Product[] = [
     {
+      id: "airpods-pro-1", 
       name: "AirPods Pro",
       price: "$249.00",
       category: "GADGETS",
@@ -15,6 +16,7 @@ const RelatedProductsOne = () => {
       categoryLink: "/category/gadgets"
     },
     {
+      id: "apple-watch-6-2", 
       name: "Apple Watch Series 6",
       price: "$399.00",
       category: "GADGETS",
@@ -23,6 +25,7 @@ const RelatedProductsOne = () => {
       categoryLink: "/category/gadgets"
     },
     {
+      id: "htc-vive-pro-3", 
       name: "HTC Vive Pro 2",
       price: "$699.00",
       category: "GADGETS",
@@ -31,6 +34,7 @@ const RelatedProductsOne = () => {
       categoryLink: "/category/gadgets"
     },
     {
+      id: "razer-blackshark-4", 
       name: "Razer Blackshark",
       price: "$159.00",
       category: "GADGETS",
@@ -38,7 +42,6 @@ const RelatedProductsOne = () => {
       productLink: "/",
       categoryLink: "/category/gadgets"
     },
-   
   ]
 
   return (
@@ -50,14 +53,13 @@ const RelatedProductsOne = () => {
             <Heading fontSize="xl" fontWeight="bold" color="black">
               Related products
             </Heading>
-           
           </VStack>
         </Flex>
 
         <SimpleGrid columns={{ base: 1, md: 2, lg: 4 }} gap={6}>
-          {products.map((product, index) => (
+          {products.map((product) => ( 
             <Box 
-              key={index}
+              key={product.id} 
               bg="white" 
               borderRadius="2xl" 
               overflow="hidden"
@@ -137,7 +139,7 @@ const RelatedProductsOne = () => {
                     transform: "scale(1.02)",
                   }}
                   transition="all 0.2s"
-                  onClick={() => addItem(product)}
+                  onClick={() => addItem(product)} 
                 >
                   Add to cart
                 </Button>
