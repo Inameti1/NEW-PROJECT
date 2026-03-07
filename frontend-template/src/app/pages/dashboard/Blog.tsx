@@ -15,7 +15,7 @@ function Blog(){
        title: "Amet Commodo Nulla Facilisi Vehicula Ipsum",
        category: "USEFUL",
        description: "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do…",
-       image: "src/app/images/article-image-5-500x415.webp",
+       image: "/images/article-image-5-500x415.webp",
        productLink: "/",
        categoryLink: "/category/gadgets"
      },
@@ -24,7 +24,7 @@ function Blog(){
        title: "Urnaneque Viverra Justo Ultrices Sapieneget",
        category: "GADGETS",
        description: "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do…",
-       image: "src/app/images/article-image-4-500x415.webp",
+       image: "/images/article-image-4-500x415.webp",
        productLink: "/",
        categoryLink: "/category/gadgets"
      },
@@ -33,7 +33,7 @@ function Blog(){
        title: "Tristique Magna Amet Purus Gravida Quisblandit",
        category: "EXPIRIENCE",
        description: "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do…",
-       image: "src/app/images/article-image-6-500x415.webp",
+       image: "/images/article-image-6-500x415.webp",
        productLink: "/",
        categoryLink: "/category/gadgets"
      },
@@ -42,7 +42,7 @@ function Blog(){
        title: "Massa Ultricies Hendrerit Dolor Magna",
        category: "USEFUL",
        description: "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do…",
-       image: "src/app/images/article-image-3-500x415.webp",
+       image: "/images/article-image-3-500x415.webp",
        productLink: "/",
        categoryLink: "/category/gadgets"
      },
@@ -51,7 +51,7 @@ function Blog(){
        title: "Consequat Mauris Nunc Congue Suscipit",
        category: "EXPIRIENCE",
        description: "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do…",
-       image: "src/app/images/article-image-2-500x415.webp",
+       image: "/images/article-image-2-500x415.webp",
        productLink: "/",
        categoryLink: "/category/gadgets"
      },
@@ -60,7 +60,7 @@ function Blog(){
        title: "Fermentum Faucibus Ornare Quam Viverra",
        category: "GADGETS",
        description: "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do…",
-       image: "src/app/images/article-image-1-500x415.webp",
+       image: "/images/article-image-1-500x415.webp",
        productLink: "/",
        categoryLink: "/category/gadgets"
      }

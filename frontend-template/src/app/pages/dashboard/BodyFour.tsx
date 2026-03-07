@@ -23,7 +23,7 @@ const BodyFour = () => {
       name: "AirPods Pro",
       price: "$249.00",
       category: "GADGETS",
-      image: "src/app/images/product-7-500x415.webp",
+      image: "/images/product-7-500x415.webp",
       productLink: "/airpod",
       categoryLink: "/category/gadgets"
     },
@@ -32,7 +32,7 @@ const BodyFour = () => {
       name: "AirTag",
       price: "$29.00",
       category: "GADGETS",
-      image: "src/app/images/product-10-500x415.webp",
+      image: "/images/product-10-500x415.webp",
       productLink: "/airtag",
       categoryLink: "/category/gadgets"
     },
@@ -41,7 +41,7 @@ const BodyFour = () => {
       name: "Apple Watch Series 6",
       price: "$399.00",
       category: "GADGETS",
-      image: "src/app/images/product-1-1-500x415.webp",
+      image: "/images/product-1-1-500x415.webp",
       productLink: "/apple",
       categoryLink: "/category/gadgets"
     },
@@ -50,7 +50,7 @@ const BodyFour = () => {
       name: "HTC Vive Pro 2",
       price: "$699.00",
       category: "GADGETS",
-      image: "src/app/images/product-6-500x415.webp",
+      image: "/images/product-6-500x415.webp",
       productLink: "/",
       categoryLink: "/category/gadgets"
     },
@@ -59,7 +59,7 @@ const BodyFour = () => {
       name: "Razer Blackshark",
       price: "$159.00",
       category: "GADGETS",
-      image: "src/app/images/product-5-500x415.webp",
+      image: "/images/product-5-500x415.webp",
       productLink: "/",
       categoryLink: "/category/gadgets"
     },
@@ -68,7 +68,7 @@ const BodyFour = () => {
       name: "Samsung Galaxy S21",
       price: "$799.00",
       category: "GADGETS",
-      image: "src/app/images/product-2-1-500x415.webp",
+      image: "/images/product-2-1-500x415.webp",
       productLink: "/",
       categoryLink: "/category/gadgets"
     }

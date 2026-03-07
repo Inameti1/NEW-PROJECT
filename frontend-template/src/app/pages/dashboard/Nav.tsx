@@ -14,7 +14,7 @@ import { PasswordInput } from '@components/ui/password-input'
 import LinkButton from '@components/shared/buttons/LinkButton'
 import useCartStore from '@stores/cart.store'
 
-const logo_IMG = "src/app/images/logo-light.svg"
+const logo_IMG = "/images/logo-light.svg"
 
 export default function NavBar() {
   const { items } = useCartStore();

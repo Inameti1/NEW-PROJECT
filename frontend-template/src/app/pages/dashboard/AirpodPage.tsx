@@ -34,7 +34,7 @@ export default function AirpodPage() {
               justifyContent="center"
             >
               <Image 
-              src="src/app/images/product-7-500x415.webp" 
+              src="/images/product-7-500x415.webp" 
               />
             </Box>
           </Box>

@@ -12,7 +12,7 @@ const BodySeven = () => {
        title: "Amet Commodo Nulla Facilisi Vehicula Ipsum",
        category: "USEFUL",
        description: "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do…",
-       image: "src/app/images/article-image-5-500x415.webp",
+       image: "/images/article-image-5-500x415.webp",
        productLink: "/",
        categoryLink: "/category/gadgets"
      },
@@ -21,7 +21,7 @@ const BodySeven = () => {
        title: "Urnaneque Viverra Justo Ultrices Sapieneget",
        category: "GADGETS",
        description: "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do…",
-       image: "src/app/images/article-image-4-500x415.webp",
+       image: "/images/article-image-4-500x415.webp",
        productLink: "/",
        categoryLink: "/category/gadgets"
      },
@@ -30,7 +30,7 @@ const BodySeven = () => {
        title: "Tristique Magna Amet Purus Gravida Quisblandit",
        category: "EXPIRIENCE",
        description: "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do…",
-       image: "src/app/images/article-image-6-500x415.webp",
+       image: "/images/article-image-6-500x415.webp",
        productLink: "/",
        categoryLink: "/category/gadgets"
      }

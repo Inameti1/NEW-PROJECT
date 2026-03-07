@@ -25,7 +25,7 @@ const Header = () => {
                 fontWeight="bold"
                 letterSpacing="wide"
                 color="gray.400"
-                fontFamily="'Poppins', sans-serif"  
+               
               >
                 From $999
               </Text>
@@ -36,7 +36,7 @@ const Header = () => {
                 lineHeight="1.2" 
                 mt={2}
                 fontWeight="bolder"
-                fontFamily="'Poppins', sans-serif"
+            
               >
                 iPhone 12 Pro
               </Heading>
@@ -94,7 +94,7 @@ const Header = () => {
                 animation="float 6s ease-in-out infinite"
               >
                 <Image
-                  src="src/app/images/home-hero-image.jpg"
+                  src="/images/home-hero-image.jpg"
                   alt="iPhone 12 Pro"
                   w="100%"
                   h="auto"

@@ -5,7 +5,7 @@ const BodyFive = () => {
     <Box minH="100vh" display="flex" alignItems="center" p={0} bg="#E7EBEE">
       <Container maxW="100%" p={0}>
         <Flex 
-          bg="" 
+          
           borderRadius="0" 
           overflow="hidden"
           boxShadow="none"
@@ -18,7 +18,7 @@ const BodyFive = () => {
           <Box flex="1.5" position="relative" bg="#111518" display="flex" alignItems="center" justifyContent="center" pl={40}>
           
             <Image 
-              src="src/app/images/home-page-cta-ipad.webp"
+              src="/images/home-page-cta-ipad.webp"
               alt="iPad Pro"
               maxW="95%"
               maxH="85%"

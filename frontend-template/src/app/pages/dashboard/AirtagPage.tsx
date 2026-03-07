@@ -34,7 +34,7 @@ export default function AirtagPage() {
               justifyContent="center"
             >
               <Image 
-              src="src/app/images/product-10-500x415.webp" 
+              src="/images/product-10-500x415.webp" 
               />
             </Box>
           </Box>

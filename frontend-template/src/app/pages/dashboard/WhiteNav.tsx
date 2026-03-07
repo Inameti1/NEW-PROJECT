@@ -13,7 +13,7 @@ import { LuBackpack, LuSearch, LuUser } from 'react-icons/lu'
 import { useState } from 'react'
 import { PasswordInput } from '@components/ui/password-input'
 
-const logo_IMGG = "src/app/images/logo-dark.svg"
+const logo_IMGG = "/images/logo-dark.svg"
 
 export default function WhiteNav() {
   const [open, setOpen] = useState(false)

@@ -5,22 +5,22 @@ const BodyOne = () => {
     {
       title: "Laptops",
       count: 245,
-      image: "src/app/images/category-laptops.webp",
+      image: "/images/category-laptops.webp",
     },
     {
       title: "Drones",
       count: 28,
-      image: "src/app/images/category-drones-2.webp",
+      image: "/images/category-drones-2.webp",
     },
     {
       title: "Smartphones",
       count: 273,
-      image: "src/app/images/category-phones.webp",
+      image: "/images/category-phones.webp",
     },
     {
       title: "Gaming",
       count: 25,
-      image: "src/app/images/category-gaming.webp",
+      image: "/images/category-gaming.webp",
     },
   ]
 
@@ -48,7 +48,7 @@ const BodyOne = () => {
                   color="black" 
                   className="category-title"
                   transition="color 0.3s"
-                  fontFamily="'Poppins', sans-serif"
+                  
                 >
                   Laptops
                 </Heading>
@@ -59,7 +59,7 @@ const BodyOne = () => {
                   lineHeight="0.9"
                   className="category-count"
                   transition="color 0.3s"
-                  fontFamily="'Poppins', sans-serif"
+                  
                 >
                   245
                 </Text>
@@ -95,7 +95,7 @@ const BodyOne = () => {
                     color="black" 
                     className="category-title"
                     transition="color 0.3s"
-                    fontFamily="'Poppins', sans-serif"
+                    
                   >
                     Drones
                   </Heading>
@@ -106,7 +106,7 @@ const BodyOne = () => {
                     lineHeight="0.9"
                     className="category-count"
                     transition="color 0.3s"
-                    fontFamily="'Poppins', sans-serif"
+                  
                   >
                     28
                   </Text>
@@ -136,7 +136,7 @@ const BodyOne = () => {
                     color="black" 
                     className="category-title"
                     transition="color 0.3s"
-                    fontFamily="'Poppins', sans-serif"
+                    
                   >
                     Smartphones
                   </Heading>
@@ -147,7 +147,7 @@ const BodyOne = () => {
                     lineHeight="0.9"
                     className="category-count"
                     transition="color 0.3s"
-                    fontFamily="'Poppins', sans-serif"
+                
                   >
                     273
                   </Text>
@@ -186,7 +186,7 @@ const BodyOne = () => {
                     color="black" 
                     className="category-title"
                     transition="color 0.3s"
-                    fontFamily="'Poppins', sans-serif"
+              
                   >
                     Gaming
                   </Heading>
@@ -197,7 +197,7 @@ const BodyOne = () => {
                     lineHeight="0.9"
                     className="category-count"
                     transition="color 0.3s"
-                    fontFamily="'Poppins', sans-serif"
+                
                   >
                     25
                   </Text>

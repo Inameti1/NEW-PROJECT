@@ -58,7 +58,7 @@ const BodyTwo = () => {
                   fontWeight="bold" 
                   color="blackAlpha.500"
                   transition="color 0.3s"
-                  fontFamily="'Poppins', sans-serif"
+                  
                 >
                   {feature.number}
                 </Text>
@@ -68,7 +68,7 @@ const BodyTwo = () => {
                   fontSize="xl" 
                   color="black"
                   transition="color 0.3s"
-                  fontFamily="'Poppins', sans-serif"
+            
                 >
                   {feature.title}
                 </Heading>
@@ -87,7 +87,7 @@ const BodyTwo = () => {
                   fontSize="sm" 
                   color="blackAlpha.600"
                   transition="color 0.3s"
-                  fontFamily="'Poppins', sans-serif"
+                
                 >
                   {feature.description}
                 </Text>

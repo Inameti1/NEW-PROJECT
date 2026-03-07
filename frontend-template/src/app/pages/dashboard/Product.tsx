@@ -26,7 +26,7 @@ function Product() {
       name: "AirPods Pro",
       price: "$249.00",
       category: "GADGETS",
-      image: "src/app/images/product-7-500x415.webp",
+      image: "/images/product-7-500x415.webp",
       productLink: "/",
       categoryLink: "/category/gadgets"
     },
@@ -35,7 +35,7 @@ function Product() {
       name: "AirTag",
       price: "$29.00",
       category: "GADGETS",
-      image: "src/app/images/product-10-500x415.webp",
+      image: "/images/product-10-500x415.webp",
       productLink: "/",
       categoryLink: "/category/gadgets"
     },
@@ -44,7 +44,7 @@ function Product() {
       name: "Apple Watch Series 6",
       price: "$399.00",
       category: "GADGETS",
-      image: "src/app/images/product-1-1-500x415.webp",
+      image: "/images/product-1-1-500x415.webp",
       productLink: "/",
       categoryLink: "/category/gadgets"
     },
@@ -53,7 +53,7 @@ function Product() {
       name: "HTC Vive Pro 2",
       price: "$699.00",
       category: "GADGETS, GAMING",
-      image: "src/app/images/product-6-500x415.webp",
+      image: "/images/product-6-500x415.webp",
       productLink: "/",
       categoryLink: "/category/gadgets"
     },
@@ -62,7 +62,7 @@ function Product() {
       name: "Razer Blackshark",
       price: "$159.00",
       category: "GADGETS, GAMING",
-      image: "src/app/images/product-5-500x415.webp",
+      image: "/images/product-5-500x415.webp",
       productLink: "/",
       categoryLink: "/category/gadgets"
     },
@@ -71,7 +71,7 @@ function Product() {
       name: "Samsung Galaxy S21",
       price: "$799.00",
       category: "SMARTPHONES",
-      image: "src/app/images/product-2-1-500x415.webp",
+      image: "/images/product-2-1-500x415.webp",
       productLink: "/",
       categoryLink: "/category/gadgets"
     },
@@ -80,7 +80,7 @@ function Product() {
       name: "Valve Index Knuckles",
       price: "$419.00",
       category: "GAMING",
-      image: "src/app/images/product-8-500x415.webp",
+      image: "/images/product-8-500x415.webp",
       productLink: "/",
       categoryLink: "/category/gaming"
     },
@@ -89,7 +89,7 @@ function Product() {
       name: "XBOX Elite Controller",
       price: "$179.00",
       category: "GAMING",
-      image: "src/app/images/product-3-500x415.webp",
+      image: "/images/product-3-500x415.webp",
       productLink: "/",
       categoryLink: "/category/gadgets"
     },
@@ -98,7 +98,7 @@ function Product() {
       name: "XBOX Series X",
       price: "$499.00",
       category: "GAMING",
-      image: "src/app/images/product-4-500x415.webp",
+      image: "/images/product-4-500x415.webp",
       productLink: "/",
       categoryLink: "/category/gadgets"
     },

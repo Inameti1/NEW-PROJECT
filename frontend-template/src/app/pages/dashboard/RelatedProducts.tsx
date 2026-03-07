@@ -8,34 +8,38 @@ const RelatedProducts = () => {
 
   const products: Product[] = [
     {
+      id: "airtag-5",
       name: "AirTag",
       price: "$29.00",
       category: "GADGETS",
-      image: "src/app/images/product-10-500x415.webp",
+      image: "/images/product-10-500x415.webp",
       productLink: "/",
       categoryLink: "/category/gadgets"
     },
     {
+      id: "apple-watch-6-2",
       name: "Apple Watch Series 6",
       price: "$399.00",
       category: "GADGETS",
-      image: "src/app/images/product-1-1-500x415.webp",
+      image: "/images/product-1-1-500x415.webp",
       productLink: "/",
       categoryLink: "/category/gadgets"
     },
     {
+      id: "htc-vive-pro-3",
       name: "HTC Vive Pro 2",
       price: "$699.00",
       category: "GADGETS",
-      image: "src/app/images/product-6-500x415.webp",
+      image: "/images/product-6-500x415.webp",
       productLink: "/",
       categoryLink: "/category/gadgets"
     },
     {
+      id: "razer-blackshark-4",
       name: "Razer Blackshark",
       price: "$159.00",
       category: "GADGETS",
-      image: "src/app/images/product-5-500x415.webp",
+      image: "/images/product-5-500x415.webp",
       productLink: "/",
       categoryLink: "/category/gadgets"
     },

@@ -77,7 +77,7 @@ function AboutUs() {
     >
 
         <Image 
-            src="src/app/images/about-us-team-768x354.webp" 
+            src="images/about-us-team-768x354.webp" 
             alt="About Us" 
             borderRadius="xl" 
             width="100%" 
@@ -239,7 +239,7 @@ function AboutUs() {
 >
     
     <Image
-        src="src/app/images/about-page-video-background-768x293.webp"
+        src="/images/about-page-video-background-768x293.webp"
         alt="About Us Team"
         width="100%"
         height="100%"
@@ -319,37 +319,37 @@ function AboutUs() {
 <Box bg="#111518" h="250px" display="flex" alignItems="center">
   <HStack justify="space-around" gap="2" w="100%">
     <Image 
-      src="src/app/images/brand-1.webp"
+      src="/images/brand-1.webp"
       alt="Brand 1"
       boxSize="80px"
       objectFit="contain"
     />
     <Image 
-      src="src/app/images/brand-2.webp"
+      src="/images/brand-2.webp"
       alt="Brand 2"
       boxSize="80px"
       objectFit="contain"
     />
     <Image 
-      src="src/app/images/brand-3.webp"
+      src="/images/brand-3.webp"
       alt="Brand 3"
       boxSize="80px"
       objectFit="contain"
     />
     <Image 
-      src="src/app/images/brand-4.webp"
+      src="/images/brand-4.webp"
       alt="Brand 4"
       boxSize="80px"
       objectFit="contain"
     />
     <Image 
-      src="src/app/images/brand-5.webp"
+      src="/images/brand-5.webp"
       alt="Brand 5"
       boxSize="80px"
       objectFit="contain"
     />
     <Image 
-      src="src/app/images/brand-6.webp"
+      src="/images/brand-6.webp"
       alt="Brand 6"
       boxSize="80px"
       objectFit="contain"
@@ -370,7 +370,7 @@ function AboutUs() {
   <Avatar.Root size="2xl">
     <Avatar.Fallback name="Frank McDonald" />
     <Avatar.Image 
-      src="src/app/images/testimonial-user-1-100x100.webp" 
+      src="/images/testimonial-user-1-100x100.webp" 
       objectFit="cover"
       borderRadius="full"
     />
@@ -394,7 +394,7 @@ function AboutUs() {
   <Avatar.Root size="2xl">
     <Avatar.Fallback name="Kelly Miller" />
     <Avatar.Image 
-      src="src/app/images/testimonial-user-2-100x100.webp" 
+      src="/images/testimonial-user-2-100x100.webp" 
       objectFit="cover"
       borderRadius="full"
     />
@@ -418,7 +418,7 @@ function AboutUs() {
   <Avatar.Root size="2xl">
     <Avatar.Fallback name="Melissa Patterson" />
     <Avatar.Image 
-      src="src/app/images/testimonial-user-3-100x100.webp" 
+      src="/images/testimonial-user-3-100x100.webp" 
       objectFit="cover"
       borderRadius="full"
     />
@@ -442,7 +442,7 @@ function AboutUs() {
   <Avatar.Root size="2xl">
     <Avatar.Fallback name="Gregory Tulson" />
     <Avatar.Image 
-      src="src/app/images/testimonial-user-4-100x100.webp" 
+      src="/images/testimonial-user-4-100x100.webp" 
       objectFit="cover"
       borderRadius="full"
     />

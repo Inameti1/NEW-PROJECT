@@ -20,7 +20,7 @@ const Footer = () => {
             
             <Flex direction="column" align="flex-start">
               <Image 
-                src="src/app/images/logo-light.svg" 
+                src="/images/logo-light.svg" 
                 alt="Gadgets Logo" 
                 h="100px"
                 w="150px"
